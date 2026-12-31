@@ -2,6 +2,8 @@
 
 Software developer (UTC+1) building Telegram bots & Mini Apps, crypto market data scanners, scrapers, and AI automations in **Python** and **TypeScript/Node.js**.
 
+🌐 **Live Portfolio & Interactive API Demo:** [mihnof.github.io](https://mihnof.github.io)
+
 ### Featured Projects
 
 - **[`perp-funding-radar`](https://github.com/Mihnof/perp-funding-radar)** (`Python`, live Bot + Telegram Mini App) — real-time perpetual funding rate scanner, basis-trap filter (`CLEAN` / `WATCH` / `TRAP`), 4-leg fee break-even calculator, and Hyperliquid OI crowding radar across 2,500+ contracts on Bybit, Bitget, OKX, and Hyperliquid. Live at [`@PerpFundingRadarBot`](https://t.me/PerpFundingRadarBot) · [TG.app Verified](https://tg.app/apps/perp-funding-radar).
